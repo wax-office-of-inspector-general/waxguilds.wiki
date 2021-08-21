@@ -2,7 +2,7 @@ The WAX Protocol is a DPoS blockchain designed to scale in conjunction with a mi
 
 The Office of Inspector General (OIG) is a neutral third-party role designed to evaluate WAX Guild Candidates' contribution to the ecosystem and provide ongoing transparency for the community. The office is designed as a committee with 3 inspector generals who will standardize WAX Guild evaluations, and properly recognize those WAX Guilds making valuable contributions to the WAX ecosystem.
 
-A step-by-step guide to submitting a report can be found here: [Report Submission](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/Report-Submission)
+A step-by-step guide to submitting a report can be found here: 
 
 
 ## Guild Ratings
@@ -10,6 +10,8 @@ A step-by-step guide to submitting a report can be found here: [Report Submissio
 The ratings are published and archived here
 
 [Guild Ratings](https://www.notion.so/Guild-Ratings-9439f28c57374a56988e6dc1369771d3)
+
+[Report Submission Guide](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/Report-Submission)
 
 ## Evaluation Process
 
