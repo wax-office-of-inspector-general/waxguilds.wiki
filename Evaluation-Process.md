@@ -31,3 +31,9 @@ Rating appeals have to be provided as [an issue in this repository](https://gith
 
 ### Block Producing Rewards
 While active producers can claim their pay daily based on produced blocks, Guilds in standby positions are paid on a monthly basis. To be eligible for payments, Guilds need to pass the minimum requirements of each month, verifying they offered a service over the paid evaluation period. Severly failing to uphold minimum requirements, or being unregistered, for a prolonged time over an evaluation period while otherwise still passing minimum requirements, can result in a proportionate share of the standby rewards getting deducted. This also applies to reinstatement periods when minimum requirements have not been met towards the end of an evaluation period. Reinstatements are always evaluated based on testnet performance. For this timeframe Guilds are considered unregistered from WAX mainnet, no matter if they actually are or not.
+
+### Confidentiality
+If required, information can be submitted to the IGs confidentially via email; Confidential submissions must still be noted in the public report published on github. 
+
+### Tiebreaker Resolution
+If two guilds are tied for a rank, the tie is resolved by looking at the points scored in the previous evaluation. The guild with a higher score in the previous month is determined to be the winner of the tie.
