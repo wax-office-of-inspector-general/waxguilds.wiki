@@ -1,5 +1,7 @@
 ## Prologue
-The Office of Inspector General (OIG) is a neutral third-party role designed to evaluate WAX Guild Candidates' contribution to the ecosystem and provide ongoing transparency for the community. The office is designed as a committee with 3 inspector generals who will standardize WAX Guild evaluations, and properly recognise those WAX Guilds making valuable contributions to the WAX ecosystem.
+The Office of Inspector General (OIG) is a neutral third-party role designed to evaluate WAX Guild Candidates' contribution to the ecosystem and provide ongoing transparency for the community.
+
+The OIG is designed as a committee of 3 IG’s, that work out a transparent and heuristic framework to evaluate all WAX guilds in a fair manner and drive the networks quality, security and competitiveness.
 
 
 ## Evaluation Process
