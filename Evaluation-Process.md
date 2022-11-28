@@ -22,6 +22,7 @@ Satisfied criteria will improve a Guild's score on the report.
 
 ### Failing an evaluation
 Guilds, that failed an evaluation based on **minimum requirements**, are granted the opportunity to apply for reinstatement. This can only be done once within an evaluation period, after addressing all outstanding issues and providing a stable service for 7 days. Guilds that have been in a Top 21 position by score during the previous evaluation, that (a) fail minimum requirements but (b) achieve the required minimum score and (c) have their issues addressed before the end of the appeal period, will instead of failing be demoted to a standby position.
+Guilds that failed the previous evaluation and don't submit an update will not be reviewed and retired by the end of the evaluation.
 
 ### Appealing ratings
 During full evaluations ratings can be appealed to be corrected/changed.
