@@ -7,7 +7,7 @@ The Office of Inspector General (OIG) is a neutral third-party role designed to 
 
 The ratings are published and archived here
 
-[Guild Ratings](https://www.notion.so/wax-oig/Versioned-Guidelines-a83f99e6acd0444ab7cec9419ca4eff0)
+[Guild Ratings](https://www.notion.so/wax-oig/Guild-Ratings-0e51defdf10641748a253ccc7f5146b1)
 
 [Report Submission Guide](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/Report-Submission)
 
