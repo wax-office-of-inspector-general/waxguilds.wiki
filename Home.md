@@ -18,8 +18,8 @@ The OIG framework and the guild rating guidelines are under constant development
 [Versioned Guidelines](https://www.notion.so/Versioned-Guidelines-9430c90bc86f4123bd8e21bd8693b8ad)
 
 ## Feedback
-[Community Feedback Log](https://www.notion.so/Community-Feedback-Log-fe450ffff7c643b29167fd01e8cb8de8)
-
+If you want to provide feedback to the OIG, please join our telegram channel 
+[WAX OIG](https://t.me/waxgov) or [the discussions] (https://github.com/wax-office-of-inspector-general/waxguilds/discussions)
 
 ## Resources
 
