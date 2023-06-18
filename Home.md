@@ -19,7 +19,7 @@ The OIG framework and the guild rating guidelines are under constant development
 
 ## Feedback
 If you want to provide feedback to the OIG, please join our telegram channel 
-[WAX OIG](https://t.me/waxgov) or [the discussions] (https://github.com/wax-office-of-inspector-general/waxguilds/discussions)
+[WAX OIG telegram channel](https://t.me/waxgov) or [the discussions section here on github](https://github.com/wax-office-of-inspector-general/waxguilds/discussions)
 
 ## Resources
 
