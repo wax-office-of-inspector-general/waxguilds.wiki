@@ -11,6 +11,10 @@ The ratings are published and archived here
 
 [Report Submission Guide](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/Report-Submission)
 
+Want to check out our previous OIG reports? Take a look at our Archive and dive into all the details:
+
+[WAX OIG Evaluation Reports Archive](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/Reports)
+
 ## Evaluation Process
 
 The OIG framework and the guild rating guidelines are under constant development. Therefore the guidelines update regularly, which can be followed here
