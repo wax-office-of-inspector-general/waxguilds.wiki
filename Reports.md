@@ -6,6 +6,7 @@ These reports hold an extensive record of the WAX Guilds' performance, including
 
 Please find below the links to the past evaluation reports, organized chronologically for your convenience:
 
+
 * [OIG Evaluation Report - March 2022](https://waxoig.medium.com/march-2022-wax-guild-ratings-report-f2f3474ff221)
 * [OIG Evaluation Report - January 2022](https://waxoig.medium.com/january-2022-wax-guild-ratings-report-f46d115d522d)
 * [OIG Evaluation Report - December 2021](https://waxoig.medium.com/december-2021-wax-guild-ratings-report-3d1a35846398)
@@ -21,7 +22,6 @@ Starting on December 2021 the evaluations move from monthly to 6 weeks with a te
 * [OIG Evaluation Report - April 2021](https://waxoig.medium.com/april-2021-wax-guild-ratings-report-f25429a827d5)
 * [OIG Evaluation Report - March 2021](https://waxoig.medium.com/march-2021-wax-guild-ratings-report-d72e23240a1d)
 * [OIG Evaluation Report - February 2021](https://waxoig.medium.com/february-2021-wax-guild-ratings-report-8da0698be775)
-
 * [OIG Evaluation Report - January 2021](https://waxoig.medium.com/january-2021-wax-guild-ratings-report-v-2-4-80fdd09935dc)
 * [OIG Evaluation Report - December 2020](https://waxoig.medium.com/december-2020-wax-guild-ratings-report-596b74de9b74)
 * [OIG Evaluation Report - November 2020](https://waxoig.medium.com/november-2020-wax-guild-ratings-report-498646ff22f6)
