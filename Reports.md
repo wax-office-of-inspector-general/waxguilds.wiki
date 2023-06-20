@@ -16,7 +16,6 @@ Please find below the links to the past evaluation reports, organized chronologi
 * [OIG Evaluation Report - July 2022](https://waxoig.medium.com/july-2022-wax-guild-ratings-report-9fe25c070ef9)
 * [OIG Evaluation Report - June 2022](https://waxoig.medium.com/june-2022-wax-guild-ratings-report-cc8527b2b1ab)
 * [OIG Evaluation Report - April 2022](https://waxoig.medium.com/april-2022-wax-guild-ratings-report-64af126717df)
-
 * [OIG Evaluation Report - March 2022](https://waxoig.medium.com/march-2022-wax-guild-ratings-report-f2f3474ff221)
 * [OIG Evaluation Report - January 2022](https://waxoig.medium.com/january-2022-wax-guild-ratings-report-f46d115d522d)
 * [OIG Evaluation Report - December 2021](https://waxoig.medium.com/december-2021-wax-guild-ratings-report-3d1a35846398)
