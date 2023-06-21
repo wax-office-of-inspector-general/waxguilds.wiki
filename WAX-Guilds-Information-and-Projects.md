@@ -7,3 +7,11 @@ This comprehensive resource includes detailed profiles of each Guild, their key 
 Whether you're a WAX token holder, a potential Guild, or simply a blockchain enthusiast, this page serves as your gateway to understanding the dynamic and valuable work of WAX Guilds. Dive in to discover the unique role each Guild plays in maintaining, securing, and evolving the WAX blockchain.
 
 Stay informed, stay involved!
+
+## WAX Guilds
+
+[Work in development]
+
+## Projects developed by Guilds on the WAX Blockchain
+
+[Work in development]
