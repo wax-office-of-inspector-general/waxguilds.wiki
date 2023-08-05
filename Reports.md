@@ -7,9 +7,11 @@ These reports hold an extensive record of the WAX Guilds' performance, including
 Please find below the links to the past evaluation reports, organized chronologically for your convenience:
 
 ### Github markdown version
+* [OIG Evaluation Report July 2023](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/5.1-July-2023-Report)
 * [OIG Evaluation Report June 2023](https://github.com/wax-office-of-inspector-general/waxguilds/wiki/5.0-June-2023-Report)
 
 ### Medium version
+* [OIG Evaluation Report - July 2023](https://waxoig.medium.com/july-2023-wax-guilds-ratings-report-20752c7ef218)
 * [OIG Evaluation Report - June 2023](https://waxoig.medium.com/june-2023-wax-guild-ratings-report-e4e06cf7944a)
 * [OIG Evaluation Report - April 2023](https://waxoig.medium.com/april-2023-wax-guilds-rating-report-86395258b73b)
 * [OIG Evaluation Report - March 2023](https://waxoig.medium.com/march-2023-wax-guild-ratings-report-c9be5f5f32f4)
