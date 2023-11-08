@@ -30,7 +30,7 @@ Want to check out our previous OIG reports? Take a look at our Archive and dive 
 
 The OIG framework and the guild rating guidelines are under constant development. Therefore the guidelines update regularly, which can be followed here
 
-[Criteria for Guilds evaluation - 5.1 (July 2023)](https://www.notion.so/wax-oig/v5-1-Office-of-Inspector-General-Guidelines-008214fe00bc47c2ac919c74c107d416)
+[Current Criteria for the Next Guilds evaluation - 5.4 (December 2023)](https://www.notion.so/wax-oig/v5-4-Office-of-Inspector-General-Guidelines-DRAFT-380bcce60cc44cfc88933b0c79007841)
 
 [Versioned Guidelines - general index](https://www.notion.so/wax-oig/Versioned-Guidelines-a83f99e6acd0444ab7cec9419ca4eff0)
 
